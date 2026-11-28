@@ -1,5 +1,5 @@
 {
-  "exported_at": 1795882299.050519,
+  "exported_at": 1795894647.328771,
   "site_base_url": "https://petedevop.github.io/wiki",
   "zone_key": "cave",
   "zone_label": "Cave",
@@ -20,7 +20,7 @@
     "room_directory": 52,
     "rooms": 52,
     "people": 30,
-    "items": 174,
+    "items": 176,
     "obstacles": 63,
     "party": 5,
     "sessions": 0,

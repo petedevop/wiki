@@ -186,7 +186,7 @@
       "id": "item-cave_poison",
       "title": "Cave Poison",
       "subtitle": "Woods",
-      "blurb": "A stoppered bottle. Dose a drink or throw it — Poison.",
+      "blurb": "A stoppered bottle. Coat a held blade — the next hit inflicts Poison.",
       "image": "assets/img/item/cave_poison.webp"
     },
     {
@@ -1044,6 +1044,13 @@
       "image": "assets/img/item/spinach.webp"
     },
     {
+      "id": "item-spite_vial",
+      "title": "Spite Vial",
+      "subtitle": "Woods",
+      "blurb": "A thin glass spite.",
+      "image": null
+    },
+    {
       "id": "item-spore_puff",
       "title": "Spore Puff",
       "subtitle": "Cave",
@@ -1140,6 +1147,13 @@
       "subtitle": "Town",
       "blurb": "Offers shelter for up to 2 Champions.",
       "image": "assets/img/item/tent.webp"
+    },
+    {
+      "id": "item-thorn_dart",
+      "title": "Thorn Dart",
+      "subtitle": "Woods",
+      "blurb": "A hollow thorn. Throw it — AGL.",
+      "image": null
     },
     {
       "id": "item-torch",
