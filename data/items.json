@@ -186,7 +186,7 @@
       "id": "item-cave_poison",
       "title": "Cave Poison",
       "subtitle": "Woods",
-      "blurb": "A stoppered bottle. Coat a held blade — the next hit inflicts Poison.",
+      "blurb": "A stoppered bottle. Coat a held melee blade — the next hit inflicts Poison.",
       "image": "assets/img/item/cave_poison.webp"
     },
     {
@@ -283,8 +283,8 @@
     {
       "id": "item-explosive_arrows",
       "title": "Explosive Arrows",
-      "subtitle": "",
-      "blurb": "Source: gear.yaml",
+      "subtitle": "Woods",
+      "blurb": "An explosive shaft. Load a bow — the shot blasts the band.",
       "image": null
     },
     {
@@ -1009,6 +1009,13 @@
       "image": "assets/img/item/snap_powder.webp"
     },
     {
+      "id": "item-soft_lead_shot",
+      "title": "Soft Lead Shot",
+      "subtitle": "Town",
+      "blurb": "Soft lead for a slingshot. Weak hit that ignores armour.",
+      "image": null
+    },
+    {
       "id": "item-soothing_potion",
       "title": "Soothing Potion",
       "subtitle": "Town",
@@ -1152,7 +1159,7 @@
       "id": "item-thorn_dart",
       "title": "Thorn Dart",
       "subtitle": "Woods",
-      "blurb": "A hollow thorn. Throw it — AGL.",
+      "blurb": "A heavy hollow thorn for the quick slot.",
       "image": null
     },
     {
