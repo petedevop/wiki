@@ -439,7 +439,7 @@
       "kind": "Trap",
       "room": 426,
       "room_title": "Troll Bridge",
-      "blurb": "Pay gold or fight Trollo threat 2 plus two bogoblin hangers-on.",
+      "blurb": "Pay Trollo's toll, haggle (CHA — fail and he doubles it), feed him meat from your pack, or fight Trollo threat 2 plus two bogoblin hangers-on.",
       "image": "assets/img/obstacle/trollo_s_toll.webp",
       "options": []
     },
