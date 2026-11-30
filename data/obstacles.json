@@ -444,6 +444,21 @@
       "options": []
     },
     {
+      "id": "obstacle-weevern_nest",
+      "title": "Weevern Nest",
+      "kind": "Scenery",
+      "room": 427,
+      "room_title": "Far Side",
+      "blurb": "The empty nest hangs over the drop. Something glints in it.",
+      "image": null,
+      "options": [
+        {
+          "label": "Climb To The Nest",
+          "stat": "AGL"
+        }
+      ]
+    },
+    {
       "id": "obstacle-witch_s_garden",
       "title": "Witch's Garden",
       "kind": "Terrain",
@@ -654,6 +669,21 @@
         {
           "label": "Pick The Lock",
           "stat": "STE"
+        }
+      ]
+    },
+    {
+      "id": "obstacle-goblin_strongbox",
+      "title": "Goblin Strongbox",
+      "kind": "Scenery",
+      "room": 447,
+      "room_title": "Loot Pile",
+      "blurb": "A strapped box sits under the heap, too heavy for one goblin.",
+      "image": null,
+      "options": [
+        {
+          "label": "Haul Out The Strongbox",
+          "stat": "STR"
         }
       ]
     },

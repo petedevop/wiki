@@ -358,13 +358,6 @@
       "image": null
     },
     {
-      "id": "item-goblin_ear",
-      "title": "Goblin Ear",
-      "subtitle": "Town",
-      "blurb": "Trophy ear — turn in five for pay.",
-      "image": "assets/img/item/goblin_ear.webp"
-    },
-    {
       "id": "item-gold_chest",
       "title": "Gold Chest",
       "subtitle": "Town",
@@ -1182,20 +1175,6 @@
       "subtitle": "Town",
       "blurb": "Worse than any bow; keeps after contest.",
       "image": "assets/img/item/training_bow.webp"
-    },
-    {
-      "id": "item-troll_eye",
-      "title": "Troll Eye",
-      "subtitle": "Town",
-      "blurb": "Trollo's eye for Mother Sedge.",
-      "image": "assets/img/item/troll_eye.webp"
-    },
-    {
-      "id": "item-troll_eye_recipe",
-      "title": "Troll Eye Recipe",
-      "subtitle": "Town",
-      "blurb": "Rare potion recipe from the witch.",
-      "image": "assets/img/item/troll_eye_recipe.webp"
     },
     {
       "id": "item-warped_shortbow",
